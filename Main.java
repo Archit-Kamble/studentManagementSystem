@@ -83,3 +83,7 @@ public class Main {
     }
 
 }
+
+// learnings -> User StudentManagement instead of studentManagement for classes
+// arr.remove(arr.get(i)) -> worng use arr.remove(i);
+// dont use == for comparing strings use .equals()
